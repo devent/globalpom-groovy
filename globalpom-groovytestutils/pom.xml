@@ -24,7 +24,7 @@
     <parent>
         <artifactId>globalpom-groovy-gmavenplus</artifactId>
         <groupId>com.anrisoftware.globalpom</groupId>
-        <version>4.8.2</version>
+        <version>4.9.0-SNAPSHOT</version>
         <relativePath>../globalpom-groovy-gmavenplus</relativePath>
     </parent>
 
@@ -108,13 +108,6 @@
         <dependency>
             <groupId>ch.qos.logback</groupId>
             <artifactId>logback-classic</artifactId>
-        </dependency>
-
-        <!-- for swing tests -->
-        <dependency>
-            <groupId>org.easytesting</groupId>
-            <artifactId>fest-swing-junit-4.5</artifactId>
-            <optional>true</optional>
         </dependency>
 
         <!-- extra look&feels -->
