@@ -24,7 +24,7 @@
     <parent>
         <artifactId>globalpom-groovy-parent</artifactId>
         <groupId>com.anrisoftware.globalpom</groupId>
-        <version>4.9.0</version>
+        <version>5.0.0</version>
     </parent>
 
     <artifactId>globalpom-groovy-it</artifactId>
